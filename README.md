@@ -1,0 +1,1 @@
+NRJTVBD is a powerful Android application designed for users who want to watch Live TV without any subscription. It offers a massive collection of high-quality channels from all over the world, optimized for smooth streaming even on slow networks.
